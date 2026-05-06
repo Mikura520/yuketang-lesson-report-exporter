@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+dist/
+build/
+
+# Local browser/session data and exported course artifacts.
+*profile*/
+drivers/
+lesson-report-output*/
+output*/
+*.docx
+*.zip
+
+# OS/editor files.
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
