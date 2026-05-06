@@ -29,6 +29,10 @@ dependencies = [
   "selenium>=4.20.0",
 ]
 
+[project.urls]
+Homepage = "https://github.com/Mikura520/yuketang-lesson-report-exporter"
+Issues = "https://github.com/Mikura520/yuketang-lesson-report-exporter/issues"
+
 [project.scripts]
 yuketang-lesson-export = "yuketang_lesson_report_exporter.cli:main"
 
